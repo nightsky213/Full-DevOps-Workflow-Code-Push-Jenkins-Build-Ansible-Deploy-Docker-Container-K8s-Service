@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: node1
+  namespace: ansible-cluster
+spec:
+  containers:
+    - name: node1
+      image: custom-ansible-node
+      command: ["/bin/bash", "-c", "sleep infinity"]
